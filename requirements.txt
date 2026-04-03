@@ -1,0 +1,7 @@
+python-dotenv
+azure-identity
+azure-ai-projects==2.0.0b2
+azure-cognitiveservices-speech
+python-docx
+openai
+openai-whisper

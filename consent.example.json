@@ -1,0 +1,9 @@
+{
+  "voiceOwner": "Full Name",
+  "company": "Microsoft",
+  "consentRecorded": true,
+  "consentStatementVersion": "en-US",
+  "consentRecordId": "consent-123",
+  "dateCaptured": "2026-04-03T00:00:00Z",
+  "notes": "optional"
+}
