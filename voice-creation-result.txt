@@ -1,0 +1,65 @@
+[2026-04-03 15:51:41] Attempt 1 — HTTP 403
+{
+  "error": {
+    "code": "Forbidden",
+    "message": "You donΓÇÖt have permission to access this resource.",
+    "innererror": {
+      "code": "InvalidPermissions",
+      "message": "You currently do not have the permission to use the personal voice. Apply the full access at https://aka.ms/customneural."
+    }
+  }
+}
+============================================================
+
+[2026-04-03 16:01:45] Manual attempt — HTTP 403
+{
+  "error": {
+    "code": "Forbidden",
+    "message": "You donΓÇÖt have permission to access this resource.",
+    "innererror": {
+      "code": "InvalidPermissions",
+      "message": "You currently do not have the permission to use the personal voice. Apply the full access at https://aka.ms/customneural."
+    }
+  }
+}
+============================================================
+
+[2026-04-03 16:51:48] Attempt 2 — HTTP 403
+{
+  "error": {
+    "code": "Forbidden",
+    "message": "You donΓÇÖt have permission to access this resource.",
+    "innererror": {
+      "code": "InvalidPermissions",
+      "message": "You currently do not have the permission to use the personal voice. Apply the full access at https://aka.ms/customneural."
+    }
+  }
+}
+============================================================
+
+[2026-04-03 17:52:02] Attempt 3 — HTTP 403
+{
+  "error": {
+    "code": "Forbidden",
+    "message": "You donΓÇÖt have permission to access this resource.",
+    "innererror": {
+      "code": "InvalidPermissions",
+      "message": "You currently do not have the permission to use the personal voice. Apply the full access at https://aka.ms/customneural."
+    }
+  }
+}
+============================================================
+
+[2026-04-03 18:52:15] Attempt 4 — HTTP 403
+{
+  "error": {
+    "code": "Forbidden",
+    "message": "You donΓÇÖt have permission to access this resource.",
+    "innererror": {
+      "code": "InvalidPermissions",
+      "message": "You currently do not have the permission to use the personal voice. Apply the full access at https://aka.ms/customneural."
+    }
+  }
+}
+============================================================
+

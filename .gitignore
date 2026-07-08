@@ -179,3 +179,9 @@ mcp_tokens.json
 *.backup
 results/
 .azure
+recordings
+output
+build/
+dist/
+package/
+person.content.json

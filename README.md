@@ -105,6 +105,10 @@ Outputs:
 - training_text_samples.jsonl
 - dataset_manifest.json
 
+Accepted transcript formats:
+- `Speaker Name: utterance text`
+- `transcript.txt` lines in utterance form: `utterance_id<TAB>utterance text`
+
 ## Word Document Talk Track
 
 You can extract .docx content directly:
@@ -118,6 +122,10 @@ Or synthesize directly from .docx:
 ```bash
 python cli.py synthesize --input-file talk-track.docx --play
 ```
+
+## Windows Package
+
+If you need to hand this to a Windows coworker who will not use VS Code, see [windows-distribution.md](windows-distribution.md).
 
 ## Consent Metadata Schema
 

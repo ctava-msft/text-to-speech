@@ -5,3 +5,4 @@ azure-cognitiveservices-speech
 python-docx
 openai
 openai-whisper
+pyannote-audio

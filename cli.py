@@ -380,6 +380,30 @@ def parse_speaker_lines(text: str, speaker_name: str) -> list[str]:
     return lines
 
 
+def parse_utterance_transcript_lines(text: str) -> list[str]:
+    lines = []
+    for raw in text.splitlines():
+        parts = raw.split("\t", 1)
+        if len(parts) != 2:
+            continue
+        utterance_id, utterance = parts[0].strip(), parts[1].strip()
+        if not utterance_id or len(utterance) < 4:
+            continue
+        if not re.fullmatch(r"[A-Za-z0-9_-]+", utterance_id):
+            continue
+        lines.append(utterance)
+    return lines
+
+
+def parse_transcript_lines(text: str, speaker_name: str, path: Path) -> list[str]:
+    speaker_lines = parse_speaker_lines(text, speaker_name)
+    if speaker_lines:
+        return speaker_lines
+    if path.name.lower() == "transcript.txt":
+        return parse_utterance_transcript_lines(text)
+    return []
+
+
 def load_transcript(path: Path) -> str:
     if path.suffix.lower() == ".docx":
         return extract_docx_text(path)
@@ -407,7 +431,7 @@ def cmd_dataset_build(args: argparse.Namespace) -> int:
     utterances: list[dict] = []
     for file_path in transcript_paths:
         text = load_transcript(file_path)
-        for line in parse_speaker_lines(text, args.speaker_name):
+        for line in parse_transcript_lines(text, args.speaker_name, file_path):
             utterances.append({"source": str(file_path), "text": line})
 
     if not utterances:
